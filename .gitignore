@@ -1,0 +1,8 @@
+weapon-detection/
+│
+├── app.py
+├── stream.py
+├── best.pt
+├── requirements.txt
+├── README.md
+├── .gitignore

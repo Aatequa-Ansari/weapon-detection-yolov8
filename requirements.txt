@@ -1,0 +1,14 @@
+streamlit
+fastapi
+uvicorn
+websockets
+requests
+ultralytics
+opencv-python-headless
+numpy
+pandas
+torch
+torchvision
+pillow
+python-multipart
+aiofiles
